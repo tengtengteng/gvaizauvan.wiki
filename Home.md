@@ -1,12 +1,14 @@
 Welcome to the gvaizauvan wiki!
-作者：
+# 作者：
 
 滕謄<daengz@foxmail.com>
 
-「貴州韻」大本營：知乎貴港QQ羣<469659042>
+## 「貴州韻」大本營：
+
+知乎貴港QQ羣<469659042>
 
 
-方案背景：
+# 方案背景：
 
 採用本人制定的[貴港話拼音方案](https://zhuanlan.zhihu.com/p/26380715)
 
@@ -14,7 +16,7 @@ Welcome to the gvaizauvan wiki!
 
 詞庫係本人蒐集整理:[貴港話詞彙](https://zhuanlan.zhihu.com/p/27090621)
 
-方案歷史進程：
+# 方案歷史進程：
 
 2017.09.06：增加编码翻译。 
 
