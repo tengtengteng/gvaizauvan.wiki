@@ -6,6 +6,11 @@ Welcome to the gvaizauvan wiki!
 ## 「貴州韻」大本營：
 
 知乎貴港QQ羣<469659042>
+[知乎首發](https://zhuanlan.zhihu.com/p/31464937)
+
+
+### 同文輸入法預覽：
+![貴州韻](https://pic2.zhimg.com/v2-7b0de9836c66056037769117447d30a9_r.jpg)
 
 
 # 方案背景：
