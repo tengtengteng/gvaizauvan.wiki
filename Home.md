@@ -5,7 +5,8 @@ Welcome to the gvaizauvan wiki!
 
 ## 「貴州韻」大本營：
 
-知乎貴港QQ羣<469659042>
+QQ羣[知乎貴港](点击链接加入群【知乎贵港】：https://jq.qq.com/?_wv=1027&k=5tVd00c)<469659042>
+
 [知乎首發](https://zhuanlan.zhihu.com/p/31464937)
 
 
