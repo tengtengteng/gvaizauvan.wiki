@@ -20,6 +20,8 @@ QQ羣[知乎貴港](https://jq.qq.com/?_wv=1027&k=5tVd00c)<469659042>
 ### 同文輸入法預覽：
 ![貴州韻](https://pic2.zhimg.com/v2-7b0de9836c66056037769117447d30a9_r.jpg)
 
+### 安裝方法
+trime：![同文安裝方法](http://imgsrc.baidu.com/forum/pic/item/e66c81ec08fa513d9ea5850b3b6d55fbb3fbd938.jpg)
 
 # 方案背景：
 
